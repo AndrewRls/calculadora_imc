@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./assets/styles.css">
+    <title>IMC</title>
+</head>
+
+<body>
+    <main>
+        <H1>Cálculo IMC</H1>
+        <p>IMC é a sigla para Índice de Massa Corpórea, parâmetro adotado pela Organização Mundial da Saúde para
+            calcular o
+            peso ideal de cada pessoa.</p>
+        <p>O índice é calculado da seguinte maneira: divide-se o peso do paciente pela sua altura elevada ao quadrado.
+            Diz-se que o indivíduo tem peso normal quando o resultado do IMC está entre 18,5 e 24,9. </p>
+        <p>Quer descobrir seu IMC? Insira seu peso e sua altura nos campos abaixo e compare com os índices da tabela.
+            Importante: siga os exemplos e use pontos como separadores.</p>
+        <div class="metricas">
+            <div class="altura">
+                <label for="altura">Altura (ex:1.70)</label>
+                <input type="number" name="altura" id="altura" placeholder="Metros">
+                <button>Calcular ></button>
+            </div>
+            <div class="peso">
+                <label for="peso">Peso (ex:69.2)</label>
+                <input type="number" name="peso" id="peso" placeholder="Quilos">
+                <button>Limpar</button>
+            </div>
+            <div class="resultado">
+                <h3>SEU IMC:</h3>
+                <h4></h4>
+            </div>
+        </div>
+
+        <h2>Veja a interpretação do IMC</h2>
+
+        <table>
+            <thead>
+                <th>IMC</th>
+                <th>CLASSIFICAÇÃO</th>
+                <th>OBESIDADE</th>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Menor que 18,5</td>
+                    <td>Magreza</td>
+                    <td class="alig">0</td>
+                </tr>
+                <tr>
+                    <td>Entre 18,5 e 29,9</td>
+                    <td>Normal</td>
+                    <td class="alig">0</td>
+                </tr>
+                <tr>
+                    <td>Entre 25,0 e 29,0</td>
+                    <td>Sobrepeso</td>
+                    <td class="alig">I</td>
+                </tr>
+                <tr>
+                    <td>Entre 30,0 e 39,9</td>
+                    <td>Obesidade</td>
+                    <td class="alig">II</td>
+                </tr>
+                <tr>
+                    <td>Maior que 40,0</td>
+                    <td>Obesidade Grave</td>
+                    <td class="alig">III</td>
+                </tr>
+            </tbody>
+
+        </table>
+    </main>
+
+    <script src="./assets/Java.js"></script>
+</body>
+
+</html>
